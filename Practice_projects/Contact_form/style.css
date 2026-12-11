@@ -6,7 +6,8 @@
 }
 
 :root {
-  --primay-color: #4ade80;
+  /* --primay-color: #4ade80; */
+  --primay-color: blue;
   --primay-dark: #22c55e;
   --bg-dark: #1a1a1a;
   --text-light: #f3f4f6;
